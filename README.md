@@ -23,24 +23,7 @@ Building real-world applications with <b>Java, Spring Boot, React, Python, AI/ML
 
 </div>
 ---
-## 👨‍💻 About Me
-<table>
-<tr>
-<td width="50%" valign="top">
 
-## 👋 Hello!
-
-I'm a Computer Science student passionate about building **real-world software applications** and solving problems through technology.
-I enjoy working across **Software Development, Backend Engineering, Full-Stack Development and Artificial Intelligence.**
-My current focus is on becoming a strong **Software Development Engineer** while continuing to explore **Machine Learning and Generative AI**.
-<br/>
-💻 Java & Spring Boot
-🌐 MERN Stack
-🤖 Machine Learning & AI
-🧠 Generative AI & RAG
-🧩 Data Structures & Algorithms
-☁️ Cloud & DevOps
-</td>
 
 ---
 
