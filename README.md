@@ -6,7 +6,7 @@
 
 <h1>👋 Hi, I'm Gonela Manmadh</h1>
 
-<h3>💻 Computer Science Student | SDE | AI/ML | Full-Stack Developer</h3>
+<h3>Computer Science Student | Aspiring Software Engineer | Java • Backend Development • AI/ML</h3>
 
 <p>
 Building real-world applications with <b>Java, Spring Boot, React, Python, AI/ML and Cloud technologies.</b>
