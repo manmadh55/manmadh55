@@ -41,7 +41,9 @@ My current focus is on becoming a strong **Software Development Engineer** while
 🧩 Data Structures & Algorithms
 ☁️ Cloud & DevOps
 </td>
+
 ---
+
 # 🛠️ Tech Stack
 
 <table>
