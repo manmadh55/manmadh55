@@ -28,7 +28,8 @@ Building real-world applications with <b>Java, Spring Boot, React, Python, AI/ML
 <tr>
 <td width="50%" valign="top">
 
-### 👋 Hello!
+## 👋 Hello!
+
 I'm a Computer Science student passionate about building **real-world software applications** and solving problems through technology.
 I enjoy working across **Software Development, Backend Engineering, Full-Stack Development and Artificial Intelligence.**
 My current focus is on becoming a strong **Software Development Engineer** while continuing to explore **Machine Learning and Generative AI**.
@@ -40,25 +41,6 @@ My current focus is on becoming a strong **Software Development Engineer** while
 🧩 Data Structures & Algorithms
 ☁️ Cloud & DevOps
 </td>
-<td width="50%" valign="top">
-### 🎯 Currently Focused On
-🌱 **Learning**
-* Data Structures & Algorithms
-* Java & Spring Boot
-* System Design
-* Advanced Machine Learning
-* Generative AI & RAG
-* Docker & Cloud
-🚀 **Goal**
-Become a strong **Backend / AI Engineer** and build scalable real-world applications.
-📍 **HYDERABAD**
-India 🇮🇳
-📫 **Reach Me**
-[manmadhgonela@gmail.com](mailto:manmadhgonela@gmail.com)
-</td>
-</tr>
-</table>
-
 ---
 # 🛠️ Tech Stack
 
