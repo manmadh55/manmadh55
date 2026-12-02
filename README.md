@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-<h1>👋 Hi, I'm Manmadh Gonela</h1>
+<h1>👋 Hi, I'm Gonela Manmadh</h1>
 
 <h3>💻 Computer Science Student | SDE | AI/ML | Full-Stack Developer</h3>
 
