@@ -1,30 +1,22 @@
 <div align="center">
 <img src="./assets/banner.svg" width="100%" alt="Manmadh Gonela Banner"/>
 <br/><br/>
-<h1>👋 Hi, I'm Manmadh Gonela</h1>
-
+<h1>👋 Hi, I'm Gonela Manmadh</h1>
 <h3>💻 Computer Science Student | SDE | AI/ML | Full-Stack Developer</h3>
-
 <p>
 Building real-world applications with <b>Java, Spring Boot, React, Python, AI/ML and Cloud technologies.</b>
 </p>
-
 <br/>
-
 <img src="https://komarev.com/ghpvc/?username=manmadh55&label=Profile%20Views&color=A78BFA&style=for-the-badge" alt="Profile Views"/>
-
 <a href="https://github.com/manmadh55">
 <img src="https://img.shields.io/badge/GitHub-Manmadh55-181717?style=for-the-badge&logo=github"/>
 </a>
-
 <a href="https://linkedin.com/in/gonela-manmadh">
 <img src="https://img.shields.io/badge/LinkedIn-Manmadh%20Gonela-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
 <a href="mailto:manmadhgonela@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-
 <br/><br/>
 
 <img src="https://img.shields.io/badge/🚀_Open_to_Work-brightgreen?style=for-the-badge"/>
