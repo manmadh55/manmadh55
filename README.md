@@ -7,7 +7,9 @@
 Building real-world applications with <b>Java, Spring Boot, React, Python, AI/ML and Cloud technologies.</b>
 </p>
 <br/>
+  
 <img src="https://komarev.com/ghpvc/?username=manmadh55&label=Profile%20Views&color=A78BFA&style=for-the-badge" alt="Profile Views"/>
+
 <a href="https://github.com/manmadh55">
 <img src="https://img.shields.io/badge/GitHub-Manmadh55-181717?style=for-the-badge&logo=github"/>
 </a>
