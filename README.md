@@ -1,359 +1,375 @@
-\<div align="center">
+<div align="center">
 
-\<img src="./assets/banner.svg" width="100%" alt="Manmadh Gonela Banner"/>
+<img src="./assets/banner.svg" width="100%" alt="Manmadh Gonela Banner"/>
 
-\<br/>\<br/>
+<br/><br/>
 
-# 👋 Hi, I'm Gonela Manmadh
+<h1>👋 Hi, I'm Manmadh Gonela</h1>
 
-### 💻 Computer Science Student | Aspiring Software Engineer | Java • Backend • AI/ML
+<h3>💻 Computer Science Student | SDE | AI/ML | Full-Stack Developer</h3>
 
-Building real-world applications with **Java, Spring Boot, React, Python, AI/ML and Cloud Technologies.**
+<p>
+Building real-world applications with <b>Java, Spring Boot, React, Python, AI/ML and Cloud technologies.</b>
+</p>
 
-\<br/>
+<br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=manmadh55&label=Profile%20Views&color=A78BFA&style=for-the-badge](https://komarev.com/ghpvc/?username=manmadh55\&label=Profile%20Views\&color=A78BFA\&style=for-the-badge)" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=manmadh55&label=Profile%20Views&color=A78BFA&style=for-the-badge" alt="Profile Views"/>
 
-\<a href="[https://github.com/manmadh55](https://github.com/manmadh55)">
-\<img src="[https://img.shields.io/badge/GitHub-Manmadh55-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Manmadh55-181717?style=for-the-badge\&logo=github)"/>
-\</a>
+<a href="https://github.com/manmadh55">
+<img src="https://img.shields.io/badge/GitHub-Manmadh55-181717?style=for-the-badge&logo=github"/>
+</a>
 
-\<a href="[https://linkedin.com/in/gonela-manmadh](https://linkedin.com/in/gonela-manmadh)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Manmadh%20Gonela-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Manmadh%20Gonela-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
+<a href="https://linkedin.com/in/gonela-manmadh">
+<img src="https://img.shields.io/badge/LinkedIn-Manmadh%20Gonela-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-\<a href="mailto\:manmadhgonela\@gmail.com">
-\<img src="[https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
+<a href="mailto:manmadhgonela@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://img.shields.io/badge/🚀\_Open_to_Internship_Opportunities-brightgreen?style=for-the-badge](https://img.shields.io/badge/🚀_Open_to_Internship_Opportunities-brightgreen?style=for-the-badge)"/>
+<img src="https://img.shields.io/badge/🚀_Open_to_Work-brightgreen?style=for-the-badge"/>
 
-\</div>
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Gonela Manmadh**, a Computer Science and Engineering student passionate about software development, problem-solving, and building impactful technology solutions.
+<table>
+<tr>
+<td width="60%" valign="top">
 
-I enjoy developing applications across **Backend Engineering, Full-Stack Development, Artificial Intelligence and Machine Learning.**
+### 👋 Hello!
 
-My primary goal is to become a strong **Software Development Engineer (SDE)** by strengthening my problem-solving abilities, mastering backend technologies, and building scalable real-world applications.
+I'm a Computer Science student passionate about building **real-world software applications** and solving problems through technology.
 
-- 💻 Strong interest in Java and Data Structures & Algorithms.
-- ⚙️ Exploring Backend Development with Spring Boot.
-- 🌐 Building Full-Stack applications using React and Node.js.
-- 🤖 Exploring Machine Learning and Generative AI.
-- 🧠 Learning Retrieval-Augmented Generation (RAG) and AI Agents.
-- ☁️ Exploring Docker, AWS and DevOps technologies.
+I enjoy working across **Software Development, Backend Engineering, Full-Stack Development and Artificial Intelligence.**
 
-### 🎓 Education
+My current focus is on becoming a strong **Software Development Engineer** while continuing to explore **Machine Learning and Generative AI**.
 
-**Institute of Aeronautical Engineering**
+<br/>
 
-B.Tech – Computer Science and Engineering
+💻 Java & Spring Boot
+🌐 MERN Stack
+🤖 Machine Learning & AI
+🧠 Generative AI & RAG
+🧩 Data Structures & Algorithms
+☁️ Cloud & DevOps
 
-- Expected Graduation: 2028
-- CGPA: 8.91/10
+</td>
+
+<td width="40%" valign="top">
 
 ### 🎯 Currently Focused On
 
-- Data Structures & Algorithms using Java
-- Object-Oriented Programming
-- Java & Spring Boot
-- Database Management Systems and SQL
-- Backend Engineering
-- Machine Learning and Generative AI
-- Docker and Cloud Technologies
+🌱 **Learning**
 
-**📍 Location:** India 🇮🇳
+* Data Structures & Algorithms
+* Java & Spring Boot
+* System Design
+* Advanced Machine Learning
+* Generative AI & RAG
+* Docker & Cloud
+
+🚀 **Goal**
+
+Become a strong **Backend / AI Engineer** and build scalable real-world applications.
+
+📍 **Location**
+
+India 🇮🇳
+
+📫 **Reach Me**
+
+[manmadhgonela@gmail.com](mailto:manmadhgonela@gmail.com)
+
+</td>
+</tr>
+</table>
 
 ---
 
-# 🛠️ Technical Skills
+# 🛠️ Tech Stack
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+<tr>
 
-### 💻 Programming Languages
+<td width="50%" valign="top">
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=java,python,js,c](https://skillicons.dev/icons?i=java,python,js,c)"/>
-\</p>
+### 💻 Languages
 
-\</td>
-\<td width="50%" valign="top">
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,js,c" />
+</p>
 
-### ⚙️ Backend Development
+</td>
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=spring,nodejs,express](https://skillicons.dev/icons?i=spring,nodejs,express)"/>
-\</p>
+<td width="50%" valign="top">
 
-\</td>
-\</tr>
+### 🤖 AI / ML
 
-\<tr>
-\<td width="50%" valign="top">
+<p>
+<img src="https://skillicons.dev/icons?i=python,sklearn,numpy,pandas,streamlit" />
+</p>
 
-### 🎨 Frontend Development
+</td>
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind](https://skillicons.dev/icons?i=html,css,js,react,tailwind)"/>
-\</p>
+</tr>
 
-\</td>
-\<td width="50%" valign="top">
+<tr>
 
-### 🗄️ Databases
+<td width="50%" valign="top">
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase](https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase)"/>
-\</p>
+### 🎨 Frontend
 
-\</td> \</tr>
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
+</p>
 
-\<tr> \<td width="50%" valign="top">
+</td>
 
-### 🤖 AI / Machine Learning
+<td width="50%" valign="top">
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,sklearn,numpy,pandas](https://skillicons.dev/icons?i=python,sklearn,numpy,pandas)"/>
-\</p>
+### 🗄️ Database
 
-\</td>
-\<td width="50%" valign="top">
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" />
+</p>
 
-### ☁️ DevOps & Cloud
+</td>
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=docker,aws,linux,githubactions](https://skillicons.dev/icons?i=docker,aws,linux,githubactions)"/>
-\</p>
+</tr>
 
-\</td>
-\</tr>
+<tr>
 
-\<tr>
-\<td width="50%" valign="top">
+<td width="50%" valign="top">
 
-### 🔧 Development Tools
+### ⚙️ Backend
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,pycharm](https://skillicons.dev/icons?i=git,github,vscode,pycharm)"/>
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring,java" />
+</p>
 
-\</td>
-\<td width="50%" valign="top">
+</td>
 
-### 📚 Computer Science Fundamentals
+<td width="50%" valign="top">
 
-`Data Structures & Algorithms`
+### ☁️ DevOps / Cloud
 
-`Object-Oriented Programming`
+<p>
+<img src="https://skillicons.dev/icons?i=docker,githubactions,aws,linux" />
+</p>
 
-`DBMS`
+</td>
 
-`SQL`
+</tr>
 
-`Operating Systems`
+<tr>
 
-`Computer Networks`
+<td width="50%" valign="top">
 
-\</td> \</tr> \</table>
+### 🔧 Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm" />
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+### 📚 Core CS
+
+<p>
+`DSA` `OOP` `DBMS` `SQL` `Operating Systems` `System Design`
+
+</p>
+
+</td>
+
+</tr>
+</table>
 
 ---
 
 # 🚀 Featured Projects
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+<tr>
 
-## 🔐 ZeroGate – ZTNA Simulator
-
-A Zero Trust Network Access simulation platform designed to demonstrate identity-based access control and secure application access.
-
-### Tech Stack
-
-`Java` `Spring Boot` `JWT` `React` `Security`
-
-### Key Features
-
-- Role-based access control.
-- JWT-based authentication.
-- Policy-based authorization.
-- Secure application access simulation.
-- Access monitoring and logging.
-
-\<a href="[https://github.com/manmadh55](https://github.com/manmadh55)">
-\<img src="[https://img.shields.io/badge/🔗\_View_Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/🔗_View_Repository-181717?style=for-the-badge\&logo=github)"/>
-\</a>
-
-\</td>
-
-\<td width="50%" valign="top">
-
-## 🧠 OpsMind – AI Incident Response Agent
-
-An AI-powered incident response system designed to analyze technical incidents and improve future responses using hindsight-based memory.
-
-### Tech Stack
-
-`React` `TypeScript` `Python` `FastAPI` `Groq` `Hindsight`
-
-### Key Features
-
-- AI-powered incident analysis.
-- Memory-based learning.
-- Automated incident response.
-- Historical incident exploration.
-- Multi-stage analysis workflow.
-
-\<a href="[https://github.com/manmadh55](https://github.com/manmadh55)">
-\<img src="[https://img.shields.io/badge/🔗\_View_Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/🔗_View_Repository-181717?style=for-the-badge\&logo=github)"/>
-\</a>
-
-\</td>
-\</tr>
-
-\<tr>
-\<td width="50%" valign="top">
+<td width="50%" valign="top">
 
 ## ❤️ Heart Risk Analyzer
 
-A Machine Learning-based heart disease risk prediction application with model explainability.
+ML-based heart disease risk prediction system with **SHAP explainability**.
 
 ### Tech Stack
 
 `Python` `Scikit-learn` `Streamlit` `SHAP`
 
-### Key Features
+### Highlights
 
-- Heart disease risk prediction.
-- Data preprocessing and feature engineering.
-- Model evaluation and optimization.
-- SHAP-based model explainability.
-- Interactive Streamlit interface.
+* Machine Learning prediction
+* Model explainability
+* Interactive Streamlit interface
+* Data preprocessing & model evaluation
 
-\<a href="[https://github.com/manmadh55/Heart_Risk_Analyzer](https://github.com/manmadh55/Heart_Risk_Analyzer)">
-\<img src="[https://img.shields.io/badge/🔗\_View_Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/🔗_View_Repository-181717?style=for-the-badge\&logo=github)"/>
-\</a>
+<br/>
 
-\</td>
+<a href="https://github.com/manmadh55/Heart_Risk_Analyzer">
 
-\<td width="50%" valign="top">
+<img src="https://img.shields.io/badge/🔗_View_Repository-181717?style=for-the-badge&logo=github"/>
 
-## 📚 PDF RAG Chatbot
+</a>
 
-A locally running AI-powered chatbot that allows users to interact with PDF documents and retrieve relevant information.
+</td>
+
+<td width="50%" valign="top">
+
+## 🧠 MindCare AI
+
+AI-powered mental wellness platform with an intelligent assistant.
 
 ### Tech Stack
 
-`Python` `Streamlit` `Ollama` `Llama 3.2` `NumPy`
+`React` `MongoDB` `Gemini API`
 
-### Key Features
+### Highlights
 
-- PDF document processing.
-- Recursive text chunking.
-- Semantic similarity-based retrieval.
-- Cross-encoder reranking.
-- Local LLM-powered question answering.
+* AI-powered assistant
+* Modern React interface
+* MongoDB backend
+* AI-based user interaction
 
-\<a href="[https://github.com/manmadh55](https://github.com/manmadh55)">
-\<img src="[https://img.shields.io/badge/🔗\_View_Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/🔗_View_Repository-181717?style=for-the-badge\&logo=github)"/>
-\</a>
+<br/>
 
-\</td>
-\</tr>
-\</table>
+<a href="https://github.com/manmadh55">
+
+<img src="https://img.shields.io/badge/🔗_View_Repository-181717?style=for-the-badge&logo=github"/>
+
+</a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+## 💼 Career Re-Entry Hub
+
+AI-powered platform helping professionals restart their careers.
+
+### Tech Stack
+
+`React` `Node.js` `MongoDB`
+
+### Highlights
+
+* Career recommendations
+* AI-powered platform
+* Full-stack architecture
+* Career-focused solution
+
+<br/>
+
+<a href="https://github.com/manmadh55">
+
+<img src="https://img.shields.io/badge/🔗_View_Repository-181717?style=for-the-badge&logo=github"/>
+
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## ✨ More Projects
+
+I'm continuously building projects across:
+
+`Software Development`
+
+`AI / ML`
+
+`Full-Stack Development`
+
+`Generative AI`
+
+`Backend Engineering`
+
+<br/><br/>
+
+<a href="https://github.com/manmadh55?tab=repositories">
+
+<img src="https://img.shields.io/badge/🚀_Explore_All_Repositories-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+
+</a>
+
+</td>
+
+</tr>
+</table>
 
 ---
 
-# 📊 GitHub Statistics
 
-\<div align="center">
+</div>
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=manmadh55&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=manmadh55\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="180"/>
-
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=manmadh55&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=manmadh55\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180"/>
-
-\<br/>\<br/>
-
-\<img src="[https://streak-stats.demolab.com?user=manmadh55&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=manmadh55\&theme=tokyonight\&hide_border=true)" width="70%"/>
-
-\</div>
-
----
-
-# 💻 LeetCode Progress
-
-\<div align="center">
-
-\<a href="[https://leetcode.com/](https://leetcode.com/)">
-\<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>
-\</a>
-
-\<br/>\<br/>
-
-\<img src="[https://leetcard.jacoblin.cool/manmadh55?theme=dark&font=Baloo&ext=heatmap](https://leetcard.jacoblin.cool/manmadh55?theme=dark\&font=Baloo\&ext=heatmap)" width="70%" alt="LeetCode Statistics"/>
-
-\</div>
-
----
 
 # 🐍 Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/manmadh55/manmadh55/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/manmadh55/manmadh55/output/github-contribution-grid-snake.svg)" width="97%" alt="GitHub Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/manmadh55/manmadh55/output/github-contribution-grid-snake.svg" width="97%" alt="GitHub Contribution Snake"/>
 
-\</div>
+</div>
+
+---
 
 ---
 
 # 💡 My Developer Journey
 
-\<div align="center">
+<div align="center">
 
-### Learn → Build → Deploy → Improve → Repeat 🔄
+> **Learn → Build → Deploy → Improve → Repeat 🔄**
 
-I believe the best way to become a better engineer is to **solve challenging problems, build real-world projects, understand fundamentals, and continuously learn new technologies.**
+I believe the best way to become a better engineer is to **build real projects, solve challenging problems, and keep learning every day.**
 
-Every project and coding challenge is another step toward becoming a better Software Engineer.
-
-\</div>
+</div>
 
 ---
 
 # 🤝 Let's Connect
 
-\<div align="center">
+<div align="center">
 
-I'm always open to connecting with developers, recruiters, and technology enthusiasts.
+I'm always open to connecting with developers, recruiters and people working on interesting technology.
 
-Let's collaborate, share ideas, and build something impactful!
+<br/>
 
-\<br/>
+<a href="https://github.com/manmadh55">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
 
-\<a href="[https://github.com/manmadh55](https://github.com/manmadh55)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)"/>
-\</a>
+<a href="https://linkedin.com/in/gonela-manmadh">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-\<a href="[https://linkedin.com/in/gonela-manmadh](https://linkedin.com/in/gonela-manmadh)">
-\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
+<a href="mailto:manmadhgonela@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-\<a href="mailto\:manmadhgonela\@gmail.com">
-\<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
-
-\<br/>\<br/>
+<br/><br/>
 
 ⭐ **If you find my projects interesting, consider giving them a star!**
 
+<br/>
+
 ### 💻 Build. Learn. Innovate. 🚀
 
-\</div>
+</div>
