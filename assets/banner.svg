@@ -41,12 +41,12 @@
 
   <!-- name -->
   <text x="600" y="140" font-family="'Segoe UI', Verdana, sans-serif" font-size="56" font-weight="700" fill="url(#nameGrad)" text-anchor="middle">
-    Manmadh Gonela
+    Gonela Manmadh
   </text>
 
   <!-- role line -->
   <text x="600" y="185" font-family="'Segoe UI', Verdana, sans-serif" font-size="19" font-weight="400" fill="#e5e7eb" text-anchor="middle" letter-spacing="0.5">
-    AIML Engineer &#8226; DevOps Engineer &#8226; &#8226; MERN Stack Developer
+    AIML Engineer &#8226; DevOps Engineer &#8226; Full Stack Developer
   </text>
 
   <!-- tagline -->
@@ -57,18 +57,18 @@
   <!-- tech chips -->
   <g font-family="'Segoe UI', Verdana, sans-serif" font-size="13" font-weight="600">
     <rect x="410" y="245" width="65" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#a78bfa" stroke-opacity="0.4"/>
-    <text x="442" y="262" fill="#e5e7eb" text-anchor="middle">Python</text>
+    <text x="442" y="262" fill="#e5e7eb" text-anchor="middle">DSA</text>
 
     <rect x="485" y="245" width="55" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#a78bfa" stroke-opacity="0.4"/>
     <text x="512" y="262" fill="#e5e7eb" text-anchor="middle">Java</text>
 
     <rect x="550" y="245" width="55" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#a78bfa" stroke-opacity="0.4"/>
-    <text x="577" y="262" fill="#e5e7eb" text-anchor="middle">MERN</text>
+    <text x="577" y="262" fill="#e5e7eb" text-anchor="middle">SQL</text>
 
     <rect x="615" y="245" width="55" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#a78bfa" stroke-opacity="0.4"/>
-    <text x="642" y="262" fill="#e5e7eb" text-anchor="middle">AWS</text>
+    <text x="642" y="262" fill="#e5e7eb" text-anchor="middle">AIML</text>
 
     <rect x="680" y="245" width="70" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#a78bfa" stroke-opacity="0.4"/>
-    <text x="715" y="262" fill="#e5e7eb" text-anchor="middle">Docker</text>
+    <text x="715" y="262" fill="#e5e7eb" text-anchor="middle">DevOps</text>
   </g>
 </svg>
