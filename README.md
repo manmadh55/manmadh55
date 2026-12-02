@@ -22,7 +22,6 @@ Building real-world applications with <b>Java, Spring Boot, React, Python, AI/ML
 <img src="https://img.shields.io/badge/🚀_Open_to_Work-brightgreen?style=for-the-badge"/>
 
 </div>
----
 
 
 ---
