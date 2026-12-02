@@ -22,17 +22,13 @@ Building real-world applications with <b>Java, Spring Boot, React, Python, AI/ML
 <img src="https://img.shields.io/badge/🚀_Open_to_Work-brightgreen?style=for-the-badge"/>
 
 </div>
-
 ---
-
 ## 👨‍💻 About Me
-
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 👋 Hello!
-
 I'm a Computer Science student passionate about building **real-world software applications** and solving problems through technology.
 I enjoy working across **Software Development, Backend Engineering, Full-Stack Development and Artificial Intelligence.**
 My current focus is on becoming a strong **Software Development Engineer** while continuing to explore **Machine Learning and Generative AI**.
@@ -44,9 +40,7 @@ My current focus is on becoming a strong **Software Development Engineer** while
 🧩 Data Structures & Algorithms
 ☁️ Cloud & DevOps
 </td>
-
 <td width="50%" valign="top">
-
 ### 🎯 Currently Focused On
 🌱 **Learning**
 * Data Structures & Algorithms
@@ -66,12 +60,10 @@ India 🇮🇳
 </table>
 
 ---
-
 # 🛠️ Tech Stack
 
 <table>
 <tr>
-
 <td width="50%" valign="top">
 
 ### 💻 Languages
@@ -175,7 +167,7 @@ India 🇮🇳
 <table>
 <tr>
 
-<td width="50%" valign="top">
+<td width="30%" valign="top">
 
 ## ❤️ Heart Risk Analyzer
 
@@ -202,7 +194,7 @@ ML-based heart disease risk prediction system with **SHAP explainability**.
 
 </td>
 
-<td width="50%" valign="top">
+<td width="30%" valign="top">
 
 ## 🧠 MindCare AI
 
@@ -233,7 +225,7 @@ AI-powered mental wellness platform with an intelligent assistant.
 
 <tr>
 
-<td width="50%" valign="top">
+<td width="30%" valign="top">
 
 ## 💼 Career Re-Entry Hub
 
@@ -260,7 +252,7 @@ AI-powered platform helping professionals restart their careers.
 
 </td>
 
-<td width="50%" valign="top">
+<td width="30%" valign="top">
 
 ## ✨ More Projects
 
